@@ -1,0 +1,193 @@
+# 🎯 AI Resume Relevance Checker
+
+A hackathon-ready frontend for an automated resume relevance checking system. This application allows users to upload resumes and job descriptions, then provides AI-powered analysis with relevance scores, missing skills identification, and improvement suggestions.
+
+## ✨ Features
+
+- **Smart File Upload**: Support for PDF and DOCX resume formats
+- **Real-time Analysis**: Instant AI-powered relevance scoring (simulated)
+- **Interactive Dashboard**: Beautiful charts and analytics
+- **Bulk Processing**: Handle multiple resumes simultaneously  
+- **Detailed Insights**: Missing skills, keyword analysis, improvement suggestions
+- **Export Reports**: Download analysis results in multiple formats
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Python 3.8+
+- pip
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd resume-relevance-checker
+```
+
+2. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the application:
+```bash
+streamlit run frontend/app.py
+```
+
+4. Open your browser to `http://localhost:8501`
+
+## 📁 Project Structure
+
+```
+frontend/
+├── app.py                 # Main Streamlit application
+├── components/
+│   ├── __init__.py
+│   ├── upload_resume.py   # Resume upload component
+│   ├── upload_jd.py       # Job description upload component  
+│   ├── results_table.py   # Results display component
+│   └── charts.py          # Chart components
+├── uploads/
+│   ├── resumes/          # Uploaded resume files
+│   └── jds/              # Uploaded job descriptions
+├── assets/
+│   ├── logos/            # Logo and brand assets
+│   └── css/              # Custom CSS files
+├── utils/
+│   ├── __init__.py
+│   ├── file_parser.py    # PDF/DOCX parsing utilities
+│   └── fake_ai.py        # Simulated AI response generator
+└── config.py             # Configuration settings
+
+requirements.txt
+README.md
+.gitignore
+```
+
+## 🎨 UI Features
+
+### Interactive Elements
+- **Real-time Loading**: Animated progress bars during analysis
+- **Hover Tooltips**: Detailed explanations for missing skills
+- **Color-coded Scores**: Visual indicators for High/Medium/Low relevance
+- **Responsive Design**: Works on desktop and mobile devices
+
+### Dashboard Analytics  
+- Score distribution histograms
+- Verdict breakdown pie charts
+- Trend analysis over time
+- Top missing skills analysis
+
+### Export Options
+- JSON detailed reports
+- CSV summary tables
+- Excel formatted results
+
+## 🤖 Simulated AI Features
+
+Currently using fake data to simulate:
+- Relevance scoring (0-100%)
+- Missing skills identification
+- Keyword extraction and highlighting
+- Improvement suggestions
+- ATS compatibility scoring
+
+## 🔧 Backend Integration Ready
+
+The frontend is designed to easily integrate with a real backend:
+
+- Modular component structure
+- Async-ready file processing
+- API endpoint placeholders
+- Error handling framework
+- Scalable data management
+
+## 🎯 Demo Data
+
+The application includes realistic fake data for demonstration:
+- Multiple job role categories (Software Engineer, Data Scientist, etc.)
+- Dynamic skill matching based on role
+- Randomized but realistic scoring algorithms
+- Professional improvement suggestions
+
+## 📊 Analytics & Insights
+
+### Score Metrics
+- **High Relevance**: 80-100% (Strong match)
+- **Medium Relevance**: 60-79% (Good match with improvements)  
+- **Low Relevance**: Below 60% (Significant changes needed)
+
+### Key Features
+- Missing skills detection
+- Keyword optimization suggestions
+- ATS-friendly formatting tips
+- Industry-specific recommendations
+
+## 🔮 Future Enhancements
+
+Backend integration points:
+- Real AI model integration (OpenAI, HuggingFace, etc.)
+- Advanced NLP processing
+- Machine learning-based matching
+- Database integration for user management
+- API endpoints for programmatic access
+
+## 🎪 Hackathon Features
+
+Perfect for demo presentations:
+- Smooth animations and transitions
+- Professional, modern UI design
+- Interactive data visualizations  
+- Realistic fake data that looks convincing
+- Multiple analysis modes (single, bulk)
+- Export and sharing capabilities
+
+## 🛠️ Technology Stack
+
+- **Frontend**: Streamlit
+- **Visualization**: Plotly, Altair
+- **Data Processing**: Pandas, NumPy
+- **File Handling**: PyPDF2, python-docx
+- **UI/UX**: Custom CSS, responsive design
+
+## 📝 Usage Examples
+
+### Single Resume Analysis
+1. Upload job description
+2. Upload single resume
+3. Click "Analyze Resume Relevance"
+4. View detailed results and suggestions
+
+### Bulk Analysis
+1. Set job description once
+2. Upload multiple resumes
+3. Run bulk analysis
+4. Export results for HR review
+
+### Dashboard Analytics
+1. Analyze multiple resumes over time
+2. View trends and patterns
+3. Identify common skill gaps
+4. Generate summary reports
+
+## 🎨 Customization
+
+Easy to customize for different industries:
+- Modify skill databases in `utils/fake_ai.py`
+- Update UI colors in CSS
+- Add new chart types in `components/charts.py`
+- Customize scoring algorithms
+
+## 🚀 Production Notes
+
+For production deployment:
+- Replace fake AI with real ML models
+- Add user authentication
+- Implement database storage
+- Add API rate limiting
+- Enable real file processing
+
+---
+
+**Built for Hackathon 2024** | Ready for Production Scaling | AI-Powered Resume Intelligence
